@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "test1",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "03a6095e-3777-4120-9e06-b810f9e83a00",
+			"database_name": "prod-d1-tutorial"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
